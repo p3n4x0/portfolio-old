@@ -14,7 +14,7 @@ baseurl: ""
 username: p3n4x0
 # typing_text: This will be typed before 'scroll down for more'.
 # > set this to your job title, e.g. Fullstack Developer
-typing_text: Hacker | Computer Science
+typing_text: Computer Science | Cloud Security | Pentesting
 # email: Your E-Mail address for the email button.
 email: p3n4x0@prontomail.com
 # For every social button you want to display, set your username or userid
@@ -36,11 +36,10 @@ about_me_title: Who Am I
 # about_me_description: This will be displayed under the title.
 about_me_description: <p class="description" data-aos="fade-down">
   👋 Hi, I'm Ismael, a passionate Hacker from Spain.</p> <p class="description" data-aos="fade-down">
-  👨‍💻 With a background in Computer Science, I specialize in Ethical Hacking, Penetration Testing, and Cybersecurity. </p> <p class="description" data-aos="fade-down">
-  💻 I enjoy solving complex machines and real-world cybersecurity challenges, particularly through platforms like <a class="highlight-link"
-    href="https://app.hackthebox.com/users/512648" target="_blank" rel="noreferrer"> HackTheBox </a>. </p> <p class="description" data-aos="fade-down">
-  🛠️ My toolkit includes scripting with Bash, Python and Go to automate tasks and streamline penetration testing workflows. </p> <p class="description" data-aos="fade-down">
-  📚 When I'm not breaking into systems ethically, I enjoy exploring emerging trends in cybersecurity.</p>
+  👨‍💻 With a background in Computer Science, I specialize in Cloud Security and Ethical Hacking. I work with AWS, Azure, and GCP, securing workloads, hosts, and containerized environments. </p> <p class="description" data-aos="fade-down">
+  💻 Before moving into cloud security, I focused on Ethical Hacking and Penetration Testing, which gave me a strong offensive mindset that I now apply to defensive strategies. </p> <p class="description" data-aos="fade-down">
+  🛠️ I code in Go and Python to build automation, detection logic, and cloud-native security tools. I also use IaC technologies like Terraform and CloudFormation to design secure and compliant infrastructures. </p> <p class="description" data-aos="fade-down">
+  📚 In my free time, I enjoy solving real-world challenges on platforms like <a class="highlight-link" href="https://app.hackthebox.com/users/512648" target="_blank" rel="noreferrer">HackTheBox</a> and exploring emerging trends in cybersecurity. </p>
 
 # SKILLS SECTION
 # show_skills_card:
@@ -59,7 +58,7 @@ show_timeline_card: true
 timeline_title: My Journey
 # cv_download_link: The link where you host your cv.
 # > e.g. you share your cv on your dropbox, then add the dropbox link here
-cv_download_link: https://github.com/p3n4x0/p3n4x0/blob/main/Isma_CV_EN.pdf
+cv_download_link: https://github.com/p3n4x0/p3n4x0/blob/main/Isma_CV_EN_Cloud.pdf
 
 # PROJECTS SECTION
 # show_projects_card:
@@ -87,7 +86,7 @@ show_contact_card: true
 # contact_title: The will be displayed as the title in the Contact section
 contact_title: Get In Touch
 # contact_description: This will be displayed under the title.
-contact_description: Whether you’re looking for a penetration tester, need advice on cybersecurity strategies, or just want to chat about ethical hacking, feel free to reach out! I'm always excited to connect with like-minded professionals and collaborate on challenging projects.
+contact_description: Whether you’re looking for a cloud security engineer, need advice on securing modern infrastructures, or just want to chat about ethical hacking and pentesting, I’d love to connect. Collaboration and knowledge sharing are at the heart of my work.
 
 # GITHUB-METADATA
 # Set this to your forked repository
