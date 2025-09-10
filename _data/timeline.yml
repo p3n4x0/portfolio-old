@@ -17,6 +17,12 @@
 #     - tag: Rails
 #   timeline-side: right
 
+- title: Sysdig
+  title-url: https://sysdig.com/
+  date: Sept 2025 - Present
+  subtitle: Cloud Security Engineer
+  timeline-side: right
+
 - title: INE Security
   title-url: https://certs.ine.com/6e81056d-c350-42b9-8a06-fc481867baec#acc.Pzn3HrNc
   date: Jan 2025
@@ -31,14 +37,16 @@
   
 - title: Sysdig
   title-url: https://sysdig.com/
-  date: Jan 2024 - Present
-  subtitle: Security Analyst
+  date: Jan 2024 - Sept 2025
+  subtitle: Cloud Security Analyst
   tags:
-    - tag: CloudSecurity
+    - tag: CloudSecurity (AWS, GCP, Azure)
     - tag: HostSecurity
-    - tag: ContainerSecurity
-    - tag: PolicyManagement
-    - tag: WorkloadProtection
+    - tag: KubernetesSecurity
+    - tag: Go, Python
+    - tag: OPA(Rego)
+    - tag: CSPM
+    - tag: CNAPP
   timeline-side: right
 
 - title: DHM
