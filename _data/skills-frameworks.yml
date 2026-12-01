@@ -1,33 +1,26 @@
-# > name: Name of your framework
-# > weight: Describes how good you know the framework - values from 1 up to 5
-#
-# Example of a framework
-# - name: Framework
-#   weight: 5
-
-- name: Angular
+- name: AWS
   weight: 5
 
-- name: AngularJS
-  weight: 3
-
-- name: React
+- name: Azure
   weight: 4
 
-- name: Node
-  weight: 1
+- name: GCP
+  weight: 4
 
-- name: Flutter
-  weight: 2
+- name: gRPC
+  weight: 4
 
-- name: Express
+- name: NATS JetStream
   weight: 3
 
-- name: Django
-  weight: 1
-
-- name: Spring
-  weight: 2
-
-- name: Rails
+- name: Neo4j
   weight: 4
+
+- name: PostgreSQL
+  weight: 3
+
+- name: ClickHouse
+  weight: 3
+
+- name: REST APIs
+  weight: 5
